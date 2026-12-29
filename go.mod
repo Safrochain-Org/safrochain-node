@@ -19,9 +19,9 @@ require (
 	cosmossdk.io/x/nft v0.1.1
 	cosmossdk.io/x/tx v0.13.8
 	cosmossdk.io/x/upgrade v0.1.4
-	github.com/CosmWasm/wasmd v0.54.11
-	github.com/CosmWasm/wasmvm/v2 v2.2.10
-	github.com/cometbft/cometbft v0.38.26
+	github.com/CosmWasm/wasmd v0.54.12
+	github.com/CosmWasm/wasmvm/v2 v2.2.11
+	github.com/cometbft/cometbft v0.38.27
 	github.com/cosmos/cosmos-db v1.1.1
 	github.com/cosmos/cosmos-sdk v0.50.15
 	github.com/cosmos/gogoproto v1.7.0
