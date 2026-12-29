@@ -18,6 +18,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - (none yet)
 
+### Security
+
+- CosmWasm wasmd v0.54.12 and wasmvm v2.2.11 for CWA-2026-007 and
+  CWA-2026-008 (CometBFT v0.38.27 comes with wasmd v0.54.12).
+  **State-machine breaking**: needs a coordinated chain upgrade.
+
 ## [v0.3.0] - 2026-11-16
 
 Security and stability release. **State-machine breaking**: every node of

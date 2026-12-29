@@ -13,7 +13,7 @@ replace (
 require (
 	cosmossdk.io/math v1.5.3
 	cosmossdk.io/x/upgrade v0.1.4
-	github.com/CosmWasm/wasmd v0.54.11
+	github.com/CosmWasm/wasmd v0.54.12
 	github.com/Safrochain_Org/safrochain v1.0.0
 	github.com/cosmos/cosmos-sdk v0.50.15
 	github.com/cosmos/ibc-go/v8 v8.8.0
@@ -51,7 +51,7 @@ require (
 	github.com/ChainSafe/go-schnorrkel v1.0.0 // indirect
 	github.com/ChainSafe/go-schnorrkel/1 v0.0.0-00010101000000-000000000000 // indirect
 	github.com/ComposableFi/go-subkey/v2 v2.0.0-tm03420 // indirect
-	github.com/CosmWasm/wasmvm/v2 v2.2.10 // indirect
+	github.com/CosmWasm/wasmvm/v2 v2.2.11 // indirect
 	github.com/DataDog/datadog-go v4.8.3+incompatible // indirect
 	github.com/DataDog/zstd v1.5.7 // indirect
 	github.com/FactomProject/basen v0.0.0-20150613233007-fe3947df716e // indirect
@@ -81,7 +81,7 @@ require (
 	github.com/cockroachdb/pebble v1.1.5 // indirect
 	github.com/cockroachdb/redact v1.1.6 // indirect
 	github.com/cockroachdb/tokenbucket v0.0.0-20230807174530-cc333fc44b06 // indirect
-	github.com/cometbft/cometbft v0.38.26 // indirect
+	github.com/cometbft/cometbft v0.38.27 // indirect
 	github.com/cometbft/cometbft-db v0.14.1 // indirect
 	github.com/consensys/gnark-crypto v0.18.2 // indirect
 	github.com/cosmos/btcutil v1.0.5 // indirect
